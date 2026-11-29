@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Book DJ Preciosa via Rolam Management — booking manager Mitch Rolam, mitch@rolams.com." />
+  <meta name="theme-color" content="#0b0612" />
+  <title>Booking Contact | DJ Preciosa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&amp;family=Montserrat:wght@700;800;900&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html" aria-label="DJ Preciosa home"><span>DJ</span>PRECIOSA</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="tabs" id="site-nav" aria-label="Primary">
+        <a class="tab" href="index.html">About</a>
+        <a class="tab" href="why-book.html">Why Book</a>
+        <a class="tab" href="venues.html">Venues</a>
+        <a class="tab" href="photos.html">Photos</a>
+        <a class="tab" href="assets/DJ-Preciosa-EPK.pdf" target="_blank" rel="noopener">EPK</a>
+        <a class="tab tab-cta is-active" href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <div class="papel" aria-hidden="true"></div>
+  <main id="main">
+    <section class="page wrap page-tight" aria-labelledby="contact-title">
+      <p class="eyebrow orange">Booking</p>
+      <h1 id="contact-title">Contact</h1>
+      <div class="accent-rule" aria-hidden="true"></div>
+      <p class="lede">Bookings go through Rolam Management. The form emails the booking manager only.</p>
+
+      <div class="contact-grid">
+        <div>
+          <p class="contact-role">Booking Manager</p>
+          <p class="contact-name">Mitch Rolam</p>
+          <p class="contact-mgmt">Rolam Management</p>
+          <p><a href="mailto:mitch@rolams.com">mitch@rolams.com</a></p>
+          <p><a href="https://rolams.com">rolams.com</a></p>
+          <div class="btn-row" style="margin:1.1rem 0 1.2rem">
+            <a class="btn btn-ghost" href="assets/DJ-Preciosa-EPK.pdf" target="_blank" rel="noopener">Download Press Kit</a>
+          </div>
+          <div class="socials-inline" aria-label="Listen and connect">
+            <a href="https://www.instagram.com/dj.preciosa/" rel="noopener noreferrer" target="_blank">Instagram @dj.preciosa</a>
+            <a href="https://soundcloud.com/info-preciosanight" rel="noopener noreferrer" target="_blank">SoundCloud</a>
+            <a href="https://www.instagram.com/preciosanight/" rel="noopener noreferrer" target="_blank">@preciosanight</a>
+            <a href="https://www.preciosanight.com/tix" rel="noopener noreferrer" target="_blank">Party tickets</a>
+            <a href="assets/DJ-Preciosa-EPK.pdf">EPK (PDF)</a>
+          </div>
+          <figure class="contact-visual">
+            <div class="frame" data-slot="contact-portrait">
+              <img src="assets/photos/gallery-02.jpg" alt="DJ Preciosa in the booth, headphones on, racing jacket" width="1192" height="900" loading="lazy" />
+            </div>
+          </figure>
+        </div>
+
+        <form class="booking-form" action="https://formsubmit.co/mitch@rolams.com" method="POST">
+          <input type="hidden" name="_subject" value="DJ Preciosa booking inquiry" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+          <!-- Set to the live URL once the domain is pointed: https://djpreciosa.com/contact.html?sent=1 -->
+          <input type="hidden" name="_next" value="https://djpreciosa.com/contact.html?sent=1" />
+
+          <p class="form-kicker">Booking inquiry</p>
+          <label>Name
+            <input type="text" name="name" required autocomplete="name" placeholder="Your name" />
+          </label>
+          <div class="form-row">
+            <label>Email
+              <input type="email" name="email" required autocomplete="email" placeholder="you@email.com" />
+            </label>
+            <label>Phone <span class="hint">(optional)</span>
+              <input type="tel" name="phone" autocomplete="tel" placeholder="(555) 000-0000" />
+            </label>
+          </div>
+          <label>Event / date / venue
+            <input type="text" name="event" required placeholder="e.g. Sat Jun 20 · The Virgil" />
+          </label>
+          <label>Message
+            <textarea name="message" rows="4" required placeholder="Crowd size, vibe, timing, budget notes…"></textarea>
+          </label>
+          <p class="form-note">Goes to booking manager <strong>Mitch Rolam</strong> at <strong>mitch@rolams.com</strong>. The first FormSubmit send may need an email confirm.</p>
+          <button class="btn btn-primary" type="submit">Send booking inquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <div class="papel papel-bottom" aria-hidden="true"></div>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> DJ Preciosa · Bookings via <a href="https://rolams.com">Rolam Management</a> · <a href="assets/DJ-Preciosa-EPK.pdf">EPK</a></p>
+      <img class="footer-brand" src="assets/brand/rolam-logo-on-dark.png" alt="Rolam Management" width="180" height="74" />
+    </div>
+  </footer>
+  <script src="data.js"></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
