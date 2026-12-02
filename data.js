@@ -136,7 +136,7 @@ window.DJ_PRECIOSA = {
   /* Accolades — add new lines at the top. Shown in the hero press line.
      Wording from Mitch, Dec 2, 2026. */
   accolades: [
-    { line: "Named Best of Nightlife 2025 by LA Weekly", source: "LA Weekly", year: "2025" }
+    { line: "Featured in LA Weekly's Favorite LGBTQ+ Parties 2025", source: "LA Weekly", year: "2025" }
   ],
 
   /* "Played For" credits — add new entries at the top.
