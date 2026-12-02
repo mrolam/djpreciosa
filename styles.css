@@ -428,6 +428,109 @@ main { flex: 1; position: relative; z-index: 1; }
 .gig-title { font-family: var(--display); font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--white); }
 .gig-meta { color: var(--gold-pale); font-size: .92rem; }
 
+/* ——— Accolade / Played For ——— */
+.press-line {
+  margin: .85rem 0 0;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(.72rem, 1.6vw, .82rem);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  line-height: 1.4;
+}
+.played-for {
+  margin-top: 2.2rem;
+  padding: 1.35rem 1.2rem 1.4rem;
+  background: #120816;
+  border: 1.5px solid var(--gold);
+  box-shadow: var(--shadow-pink);
+}
+.played-for h2 { color: var(--gold); margin-bottom: .9rem; }
+.played-for-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: .8rem;
+}
+@media (min-width: 700px) {
+  .played-for-list { grid-template-columns: repeat(3, 1fr); gap: .9rem; }
+}
+.played-for-list li {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: .25rem;
+  min-height: 5.2rem;
+  padding: .9rem .95rem;
+  border: 1.2px solid var(--gold);
+  background: rgba(229, 188, 20, 0.06);
+}
+.played-for-list strong {
+  font-family: var(--display);
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--white);
+  font-size: 1rem;
+}
+.played-for-list span {
+  color: var(--gold-pale);
+  font-size: .92rem;
+  line-height: 1.35;
+}
+.played-for-venues { margin-top: 1.4rem; }
+
+.sold-out {
+  margin-top: 1.4rem;
+  padding: 1.35rem 1.2rem 1.4rem;
+  background: #120816;
+  border: 1.5px solid var(--gold);
+  box-shadow: var(--shadow-pink);
+}
+.sold-out h2 { color: var(--gold); margin-bottom: .9rem; }
+.sold-out-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: .8rem;
+}
+@media (min-width: 700px) {
+  .sold-out-list { grid-template-columns: repeat(3, 1fr); gap: .9rem; }
+}
+.sold-out-list li {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: .25rem;
+  min-height: 4.4rem;
+  padding: .9rem .95rem;
+  border: 1.2px solid var(--pink);
+  background: rgba(255, 46, 147, 0.08);
+  position: relative;
+}
+.sold-out-list li::after {
+  content: "Sold out";
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: .62rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--pink);
+}
+.sold-out-list strong {
+  font-family: var(--display);
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--white);
+  font-size: 1rem;
+}
+
+
+
 /* ——— Contact form ——— */
 .contact-grid { display: grid; gap: 1.6rem; }
 @media (min-width: 840px) { .contact-grid { grid-template-columns: .85fr 1.15fr; align-items: start; } }

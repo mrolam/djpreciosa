@@ -44,6 +44,49 @@
   });
 })();
 
+/* Accolade press line and Played For list from data.js.
+   Static HTML is the fallback; this keeps the page in sync when data.js is edited. */
+(function () {
+  var data = window.DJ_PRECIOSA;
+  if (!data) return;
+
+  var press = document.getElementById("press-highlight");
+  if (press && data.accolades && data.accolades.length) {
+    press.textContent = data.accolades[0].line;
+    press.hidden = false;
+  }
+
+  var root = document.getElementById("played-for-list");
+  if (root && data.playedFor) {
+    root.innerHTML = data.playedFor.map(function () {
+      return "<li><strong></strong><span></span></li>";
+    }).join("");
+    var items = root.querySelectorAll("li");
+    data.playedFor.forEach(function (item, i) {
+      if (!items[i]) return;
+      items[i].querySelector("strong").textContent = item.name || "";
+      var detail = items[i].querySelector("span");
+      if (item.detail) {
+        detail.textContent = item.detail;
+      } else {
+        detail.remove();
+      }
+    });
+  }
+
+  var sold = document.getElementById("sold-out-list");
+  if (sold && data.soldOutShows) {
+    sold.innerHTML = data.soldOutShows.map(function () {
+      return "<li><strong></strong></li>";
+    }).join("");
+    var soldItems = sold.querySelectorAll("li");
+    data.soldOutShows.forEach(function (item, i) {
+      if (!soldItems[i]) return;
+      soldItems[i].querySelector("strong").textContent = item.name || "";
+    });
+  }
+})();
+
 
 /* ——— Next Gig countdown ———
    Reads upcomingGigs from data.js, picks the soonest start still in the future,

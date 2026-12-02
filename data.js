@@ -53,7 +53,7 @@ window.DJ_PRECIOSA = {
     ],
     gallery: [
       { slot: "gallery-crowd-02", src: "assets/photos/crowd-02.jpg", alt: "A packed, orange-lit dance floor in front of the decks", caption: "The floor", note: "assets/ig/02.jpg" },
-      { slot: "gallery-crowd-03", src: "assets/photos/crowd-03.jpg", alt: "Black-and-white crowd and stage at Gasolina, The Avalon, Hollywood", caption: "Gasolina at The Avalon, Hollywood", note: "assets/ig/03.jpg — atmosphere only; Jay is not visible. Not added as a booking credit." },
+      { slot: "gallery-crowd-03", src: "assets/photos/crowd-03.jpg", alt: "Black-and-white crowd and stage at Gasolina, The Avalon, Hollywood", caption: "Gasolina at The Avalon, Hollywood", note: "assets/ig/03.jpg — atmosphere only; Jay is not visible. Credit confirmed by Mitch Dec 2, 2026 (Gasolina at House of Blues Anaheim and The Avalon)." },
       { slot: "gallery-01", src: "assets/photos/gallery-01.jpg", alt: "DJ Preciosa on the talent trailer steps at LA Pride", caption: "LA Pride", note: "EPK IG photo (ig-2)." },
       { slot: "gallery-02", src: "assets/photos/gallery-02.jpg", alt: "DJ Preciosa in the booth, headphones on, racing jacket", caption: "In the booth", note: "EPK IG photo (ig-3)." },
       { slot: "gallery-03", src: "assets/photos/gallery-03.jpg", alt: "DJ Preciosa at the decks", caption: "At the decks", note: "EPK IG photo (ig-5)." },
@@ -131,5 +131,27 @@ window.DJ_PRECIOSA = {
   residencies: ["Los Angeles", "San Francisco", "Chicago", "New York"],
   citiesToured: ["San Diego", "Oakland", "NYC", "San Francisco", "Miami"],
   press: ["LA Weekly", "CALÓNews", "Shoutout LA"],
-  genres: ["Latin House", "Reggaeton", "Perreo", "Cumbia", "Dembow", "R&B"]
+  genres: ["Latin House", "Reggaeton", "Perreo", "Cumbia", "Dembow", "R&B"],
+
+  /* Accolades — add new lines at the top. Shown in the hero press line.
+     Wording from Mitch, Dec 2, 2026. */
+  accolades: [
+    { line: "Named Best of Nightlife 2025 by LA Weekly", source: "LA Weekly", year: "2025" }
+  ],
+
+  /* "Played For" credits — add new entries at the top.
+     Sourced Dec 2, 2026 from Mitch / Jay. */
+  playedFor: [
+    { name: "Gasolina", detail: "House of Blues Anaheim & The Avalon" },
+    { name: "Latination", detail: "" },
+    { name: "GLAAD Awards", detail: "" }
+  ],
+
+  /* Sold-out shows — add new venues at the top.
+     Sourced Dec 2, 2026 from Mitch / Jay. No per-venue city labels. */
+  soldOutShows: [
+    { name: "Elsewhere" },
+    { name: "Brooklyn Made" },
+    { name: "Teragram" }
+  ]
 };
