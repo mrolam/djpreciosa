@@ -27,7 +27,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { height: 100%; scroll-behavior: smooth; }
+html { height: 100%; scroll-behavior: smooth; scroll-padding-top: calc(var(--header) + 12px); }
 body {
   margin: 0;
   min-height: 100%;
@@ -530,6 +530,56 @@ main { flex: 1; position: relative; z-index: 1; }
 }
 
 
+
+
+/* ——— Already booked dates ——— */
+.booked-dates {
+  margin-top: 2.4rem;
+  padding: 1.35rem 1.2rem 1.4rem;
+  background: #120816;
+  border: 1.5px solid var(--gold);
+  box-shadow: var(--shadow-pink);
+}
+.booked-dates h2 { color: var(--gold); margin-bottom: .35rem; }
+.booked-lead {
+  margin: 0 0 1.05rem;
+  color: var(--gold-pale);
+  max-width: 36rem;
+}
+.booked-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+}
+.booked-item {
+  display: grid;
+  grid-template-columns: minmax(13.5rem, 16.5rem) 1fr;
+  gap: .35rem 1.1rem;
+  align-items: baseline;
+  padding: .8rem 0;
+  border-bottom: 1px solid rgba(229, 188, 20, 0.22);
+}
+.booked-item:last-child { border-bottom: 0; }
+.booked-when {
+  font-family: var(--display);
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--pink);
+  font-size: .82rem;
+}
+.booked-detail {
+  color: var(--cream);
+  font-size: 1.02rem;
+}
+.booked-empty {
+  margin: 0;
+  color: var(--gold-pale);
+}
+@media (max-width: 640px) {
+  .booked-item { grid-template-columns: 1fr; padding: .85rem 0; }
+}
 
 /* ——— Contact form ——— */
 .contact-grid { display: grid; gap: 1.6rem; }

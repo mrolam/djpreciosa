@@ -88,6 +88,68 @@
 })();
 
 
+
+/* Render already-booked dates from data.js.
+   Static HTML is the fallback; this keeps the list in sync and
+   drops a date once that calendar day has ended in America/Los_Angeles. */
+(function () {
+  var data = window.DJ_PRECIOSA;
+  var root = document.getElementById("dates");
+  var list = document.getElementById("booked-dates-list");
+  var lead = document.getElementById("booked-dates-lead");
+  var empty = document.getElementById("booked-dates-empty");
+  if (!data || !root || !list || !data.bookedDates) return;
+
+  function todayLA() {
+    return new Date().toLocaleDateString("en-CA", { timeZone: "America/Los_Angeles" });
+  }
+
+  function formatWhen(iso) {
+    var parts = iso.split("-").map(Number);
+    if (parts.length !== 3 || parts.some(function (n) { return !Number.isFinite(n); })) return iso;
+    var utc = new Date(Date.UTC(parts[0], parts[1] - 1, parts[2], 12));
+    return utc.toLocaleDateString("en-US", {
+      weekday: "long",
+      month: "short",
+      day: "numeric",
+      year: "numeric",
+      timeZone: "UTC"
+    });
+  }
+
+  var today = todayLA();
+  var upcoming = data.bookedDates
+    .filter(function (d) { return d && d.date && d.date >= today; })
+    .slice()
+    .sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
+
+  if (!upcoming.length) {
+    list.innerHTML = "";
+    list.hidden = true;
+    if (lead) lead.hidden = true;
+    if (empty) empty.hidden = false;
+    return;
+  }
+
+  list.hidden = false;
+  if (lead) lead.hidden = false;
+  if (empty) empty.hidden = true;
+  list.innerHTML = upcoming.map(function () {
+    return '<li class="booked-item"><span class="booked-when"></span></li>';
+  }).join("");
+  var items = list.querySelectorAll(".booked-item");
+  upcoming.forEach(function (d, i) {
+    if (!items[i]) return;
+    items[i].querySelector(".booked-when").textContent = formatWhen(d.date);
+    if (d.detail) {
+      var detail = document.createElement("span");
+      detail.className = "booked-detail";
+      detail.textContent = d.detail;
+      items[i].appendChild(detail);
+    }
+  });
+})();
+
 /* ——— Next Gig countdown ———
    Reads upcomingGigs from data.js, picks the soonest start still in the future,
    and rolls over automatically when that date passes. */

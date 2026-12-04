@@ -153,5 +153,23 @@ window.DJ_PRECIOSA = {
     { name: "Elsewhere" },
     { name: "Brooklyn Made" },
     { name: "Teragram" }
+  ],
+
+  /* Already booked — Jay's taken dates for bookers.
+     Add or edit entries here (YYYY-MM-DD). `detail` is optional;
+     only include a venue or note when Jay named one. Do not invent any.
+     The homepage list sorts by date and drops a date once that day has
+     ended in America/Los_Angeles.
+     Sourced Dec 3, 2026 from Jay, via Mitch. */
+  bookedDates: [
+    { date: "2026-12-07" },
+    { date: "2026-12-09" },
+    { date: "2026-12-11" },
+    { date: "2026-12-12", detail: "DTLA Plane Hangar" },
+    { date: "2026-12-15" },
+    { date: "2026-12-18" },
+    { date: "2026-12-19", detail: "BOLO Pomona" },
+    { date: "2026-12-31", detail: "NYE at the Queen Mary" },
+    { date: "2027-01-16" }
   ]
 };

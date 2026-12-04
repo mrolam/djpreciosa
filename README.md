@@ -69,6 +69,7 @@ Tickets: https://www.preciosanight.com/tix
 
 ## Fun extras
 
+- **Already booked dates** on the homepage (`#dates`), also linked from the nav on every page. Edit `bookedDates` in `data.js` (`date` as `YYYY-MM-DD`, optional `detail` only when Jay named a venue or note). The list sorts by date and drops a date once that day has ended in America/Los_Angeles. If none remain, the section stays and says the calendar is open.
 - **Next Gig countdown** on the homepage (`#next-gig`). It reads `upcomingGigs` in `data.js` and uses the soonest `start` still in the future (ISO 8601 with timezone). When that date passes, it rolls to the next entry. If none are upcoming, it shows “Next Preciosa Night — Dates dropping soon” and still links to https://www.preciosanight.com/tix. Paste a new object into `upcomingGigs` when a date is announced (there’s an example in the comment above that array).
 - **Confetti** in pink, gold and orange (papel-picado flags plus diamonds) fires on Book / booking CTAs. Vanilla JS, no libraries. Honors `prefers-reduced-motion`. Clicks still go through to `contact.html` or `mailto:`.
 
