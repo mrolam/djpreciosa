@@ -296,7 +296,7 @@ main { flex: 1; position: relative; z-index: 1; }
   width: min(100%, 380px);
   margin-inline: auto;
 }
-.hero-frame img { object-position: 50% 20%; }
+.hero-frame img { object-position: 50% 50%; }
 .about-frame { aspect-ratio: 3 / 4; }
 .about-frame img { object-position: 50% 16%; }
 .frame figcaption {

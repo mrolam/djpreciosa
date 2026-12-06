@@ -21,9 +21,9 @@ window.DJ_PRECIOSA = {
     hero: {
       slot: "hero",
       src: "assets/photos/hero.jpg",
-      alt: "DJ Preciosa in headphones at the decks",
-      caption: "At the decks",
-      note: "Cropped from assets/ig/01.jpg (972x1724 pinned reel cover). Instagram UI in the corner was cropped out. A clean higher-res original would improve the tall hero."
+      alt: "DJ Preciosa in sunglasses and yellow-orange braids, photographed from a low angle against a blue sky",
+      caption: "Hero",
+      note: "High-res portrait from Jay, Dec 6, 2026. Optimized to 1067x1600. The former hero (cropped IG reel still) is kept unused as assets/photos/hero-decks.jpg."
     },
     about: {
       slot: "about-portrait",
@@ -62,7 +62,8 @@ window.DJ_PRECIOSA = {
       { slot: "gallery-bolo-01", src: "assets/photos/bolo-01.jpg", alt: "DJ Preciosa with BOLO at the Hollywood Palladium", caption: "With BOLO, Hollywood Palladium, Nov 2026", note: "assets/ig/bolo-01.jpg" }
     ],
     unused: [
-      { file: "assets/ig/bolo-06.jpg", reason: "Unidentified person; do not use." }
+      { file: "assets/ig/bolo-06.jpg", reason: "Unidentified person; do not use." },
+      { file: "assets/photos/hero-decks.jpg", reason: "Former hero (cropped IG reel still). Replaced Dec 6, 2026. Kept in the repo unused." }
     ]
   },
 

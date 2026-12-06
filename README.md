@@ -34,7 +34,7 @@ Edit **`data.js`** to add gigs, swap photo paths, or change mix links. Photo slo
 
 | Slot | File now | Role |
 |------|----------|------|
-| `hero` | `assets/photos/hero.jpg` | Tall cropped hero from `assets/ig/01.jpg` (pinned reel cover, 972×1724). Reel UI was cropped out. **A clean higher-res original would improve this.** Not full-bleed. |
+| `hero` | `assets/photos/hero.jpg` | High-res portrait from Jay, Dec 6, 2026 (optimized 1067×1600). The former hero is kept unused as `assets/photos/hero-decks.jpg`. Not full-bleed. |
 | `about-portrait` | `assets/photos/about.jpg` | About / Why Book portrait (EPK ig-1) |
 | `contact-portrait` | `assets/photos/gallery-02.jpg` | Contact page (EPK ig-3) |
 | `mix-social-proof` | `assets/photos/bolo-01.jpg` | Next to Latest Mix — Jay with BOLO, high-res, **not** the hero |
