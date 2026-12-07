@@ -161,12 +161,12 @@ window.DJ_PRECIOSA = {
      only include a venue or note when Jay named one. Do not invent any.
      The homepage list sorts by date and drops a date once that day has
      ended in America/Los_Angeles.
-     Event names updated Dec 6, 2026 from Jay, via Mitch. */
+     Event names updated Dec 7, 2026 from Jay, via Mitch. */
   bookedDates: [
     { date: "2026-12-07", detail: "Condesa Event at Bar Chloe" },
     { date: "2026-12-09", detail: "Perreo Wednesdays @ LA CITA" },
     { date: "2026-12-11", detail: "PIÑA @ LA CITA" },
-    { date: "2026-12-12", detail: "Kosmic Gardens, EDM DTLA" },
+    { date: "2026-12-12", detail: "Chillout Gardenz, Downtown Ventura" },
     { date: "2026-12-15", detail: "Great White Holiday Party" },
     { date: "2026-12-18", detail: "South Bay Perreo, Manhattan Beach" },
     { date: "2026-12-19", detail: "BOLO Pomona" },
